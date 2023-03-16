@@ -1,8 +1,3 @@
-Welcome to the DPAssignment3 wiki!
-
-How to run the project: 
-You just simply need to download the repository Open the Assigment3 folder and click on the index.html file. You should see the website pop up after clicking it.
-
 The design and development of this project are done entirely in HTML and CSS. I have used visual studio code as an IDE for the development of this project.
 
 The core principles of this website:
